@@ -1,0 +1,56 @@
+Programm compr
+
+Antud programm võtab standardsisendis asuva faili ja pakib selle
+standardväljundis asuvasse faili, kasutades Huffmanni algoritmi.
+
+Juhul kui algoritm suudetakse edukalt läbida, annab programm vastuseks koodi 0,
+vea olukorra puhul kuvab veateate stderr kaudu ja vastuseks kood 1.
+
+Juhul kui tekib viga, siis on väljundfail mitteterviklik ja selle võib soovi
+korral kas asendada või ära kustutada.
+
+
+___I._PAIGALDAMINE___
+
+Programmi paigaldamiseks saab kasutada käsku make, mille tulemusel programm
+ehitatakse lähtekoodist.
+
+Käsuga:
+
+make
+
+ehitatakse lähtekoodist antud programm
+
+Käsuga:
+
+make clean
+
+saab kustutada programmi ehitamisel tekkinud lisafailid ning taastada esialgse
+olukorra (enne ehitamist). NB! Ei eemalda muid kasutaja poolt tehtud faile.
+
+Vaikimisi kompileeritakse programm unix-i keskkonnale. Juhul kui on vaja
+kasutada programmi windows keskkonnas saab programmi kompileerida vastavalt
+käsuga:
+
+make OS=win [clean]
+
+või muutes failis Makefile OS muutuja väärtuseks vastavalt unix või win.
+Unix väärtusega kompileeritud programm töötab ka mac os x keskkonnas. 
+
+
+___II._KASUTAMINE___
+
+Failide pakkimiseks tuleb kasutada käsku:
+
+./compr <sisend.fail >väljund.faili
+
+kus sisend.fail ja väljund.fail on vastavalt lähtefaili, mis pakitakse, ning
+tulemusfaili, mis sisaldab lähtefaili pakitud kujul, nimed.
+
+Faili lahtipakkimiseks kasutada käsku:
+
+./compr -d <sisend.fail >väljund.faili
+
+kus sisend.fail on eelnevalt programmiga pakitud fail ning väljund.fail
+tulemuseks saadud lahtipakitud faili nimi.
+
